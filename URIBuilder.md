@@ -1,6 +1,6 @@
 The URIBuilder class is extremely useful for URI and URL construction and manipulation. It is used within HTTPBuilder, but it is also useful even from plain Java code.
 
-If you've ever attempted to change a URL relative to its current path, you've probably noticed that using URI.resolvePath(..) strips off everything after the last '/' of the URI, including any 'document,' query string and fragment. URIBuilder aims to make URI manipulation a lot easier and allows you to manipulate aspects of the URL while maintaining the other pieces:
+If you've ever attempted to change a URL relative to its current path, you've probably noticed that using `URI.resolvePath(..)` strips off everything after the last '/' of the URI, including any 'document,' query string and fragment. URIBuilder aims to make URI manipulation a lot easier and allows you to manipulate aspects of the URL while maintaining the other pieces:
 
 ```groovy
 import groovyx.net.http.URIBuilder
@@ -29,7 +29,8 @@ assert uri.toString() == 'https://localhost:8080/one/four/five?a=1#asdf2'
 // control the entire path with leading '/' :
 uri.path = '/six'
 assert uri.toString() == 'https://localhost:8080/six?a=1#asdf2'
-Query parameters can also be easily manipulated as a map:
+
+// Query parameters can also be easily manipulated as a map:
 
 def uri = new groovyx.net.http.URIBuilder( 'http://localhost?a=1&b=2' )
 assert uri.query instanceof Map
