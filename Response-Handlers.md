@@ -78,7 +78,7 @@ http.handler.failure = { resp ->
 }
  
 // we can set code-specific default handlers as well:
-http.handler.'404 = { 'Not Found' }
+http.handler.'404' = { 'Not Found' }
  
 def result = http.get( uri:'http://www.google.com/asdfg' )
 assert result == 'Not Found'
