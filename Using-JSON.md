@@ -3,7 +3,7 @@ JSON responses can be automatically handled by HTTPBuilder's default content par
 The following is a working example (try it!) of accessing a Twitter feed using HTTPBuilder and JSON.
 
 ```groovy
-@Grab(group='org.codehaus.groovy.modules.http-builder', module='http-builder', version='0.7' )
+@Grab('org.codehaus.groovy.modules.http-builder:http-builder:0.7' )
  
 import groovyx.net.http.HTTPBuilder
  
