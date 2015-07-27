@@ -24,6 +24,10 @@ OAuth is supported in HTTPBuilder since version 0.5.1. Support is provided by th
 The Signpost documentation contains an example of how to obtain access tokens out-of-band. It's not completely straightforward, but it can be made significantly easier by using an interactive Groovy shell session. This allows execution to pause while you switch to your browser to access the validation URL. Below is an example:
 
 ```bash
+groovy:000> groovy.grape.Grape.grab(group: 'oauth.signpost', module: 'signpost-core', version: '1.2.1.2')
+===> null
+groovy:000> import oauth.signpost.basic.*
+===> import oauth.signpost.*
 groovy:000> import oauth.signpost.basic.*
 ===> [import oauth.signpost.*, import oauth.signpost.basic.*]
 groovy:000> consumer = new DefaultOAuthConsumer('<YOUR CONSUMER KEY HERE>', '<YOUR CONSUMER SECRET HERE>')
