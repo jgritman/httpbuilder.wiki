@@ -101,7 +101,7 @@ To see the raw request and response output, change the Apache HttpClient logging
 ```
 
 ## Building using Maven
-Some examples on this wiki use the @Grab notation to resolve the HTTBuilder jar dependencies.  To resolve using Maven use the following snippet:
+Some examples on this wiki use the `@Grab` notation to resolve the HTTBuilder jar dependencies.  To resolve using Maven use the following snippet:
 
 ```xml
 <dependency>
