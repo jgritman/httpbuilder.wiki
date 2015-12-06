@@ -99,3 +99,14 @@ To see the raw request and response output, change the Apache HttpClient logging
     <priority value="DEBUG" />
 </category>
 ```
+
+## Building using Maven
+Some examples on this wiki use the @Grab notation to resolve the HTTBuilder jar dependencies.  To resolve using Maven use the following snippet:
+
+```xml
+<dependency>
+  <groupId>org.codehaus.groovy.modules.http-builder</groupId>
+  <artifactId>http-builder</artifactId>
+  <version>0.7</version>
+</dependency>
+```
