@@ -15,6 +15,15 @@ When a request is made, the server will respond with a 401 status and a WWW-Auth
 
 See the HTTPClient authentication doc for more details.
 
+### Pre-emptive authentication
+
+If you want to send the authorization header without waiting for the server to ask for it, you need currently to do it manually (see #61):
+
+```groovy
+http.setHeaders([Authorization: "Basic dG90dTI2Nzg6dG90dTI2Nzg="])```
+
+(where `dG90dTI2Nzg6dG90dTI2Nzg=` is typically base64-encoded "user:password")
+
 ## OAuth Support
 
 OAuth is supported in HTTPBuilder since version 0.5.1. Support is provided by the Signpost framework in HTTPBuilder, RESTClient and HttpURLClient.
