@@ -20,7 +20,8 @@ See the HTTPClient authentication doc for more details.
 If you want to send the authorization header without waiting for the server to ask for it, you need currently to do it manually (see #61):
 
 ```groovy
-http.setHeaders([Authorization: "Basic dG90dTI2Nzg6dG90dTI2Nzg="])```
+http.setHeaders([Authorization: "Basic dG90dTI2Nzg6dG90dTI2Nzg="])
+```
 
 (where `dG90dTI2Nzg6dG90dTI2Nzg=` is typically base64-encoded "user:password")
 
