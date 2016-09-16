@@ -58,7 +58,7 @@ getClass().getResource( "/truststore.jks" ).withInputStream {
 }
  
 http.client.connectionManager.schemeRegistry.register(
-        new Scheme("https", new SSLSocketFactory(keyStore), 443) )
+        new Scheme("https", 443, new SSLSocketFactory(keyStore)) )
  
 def status = http.request( HEAD ) {
     response.success = { it.status }
