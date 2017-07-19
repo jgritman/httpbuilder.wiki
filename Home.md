@@ -13,7 +13,7 @@ import groovyx.net.http.HTTPBuilder
 import static groovyx.net.http.Method.GET
 import static groovyx.net.http.ContentType.TEXT
  
-// initialze a new builder and give a default URL
+// initialize a new builder and give a default URL
 def http = new HTTPBuilder( 'http://www.google.com/search' )
  
 http.request(GET,TEXT) { req ->
