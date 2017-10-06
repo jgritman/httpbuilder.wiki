@@ -1,3 +1,5 @@
+See also newer fork at https://github.com/http-builder-ng/http-builder-ng
+
 HTTPBuilder is optimized for three tasks:
 
 1. Streaming response handling,
