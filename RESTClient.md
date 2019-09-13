@@ -43,16 +43,18 @@ The above example takes advantage of HTTPBuilder's default failure handler, whic
 ### GET our friends' timeline
 
 ```groovy
-def resp = twitter.get( path: 'home_timeline.json' )
+def map = twitter.get( path: 'home_timeline.json' )
+def resp = map['response']
+def data = map['reader']
 assert resp.status == 200
 assert resp.contentType == JSON.toString()
-assert ( resp.data instanceof List )
-assert resp.data.status.size() > 0
+assert ( data instanceof List )
+assert data.status.size() > 0
 ```
 
 All request parameters are defined here.
 
-The `resp` field in the above example is an instance of HttpResponseDecorator. Calling resp.getData() returns the parsed response content. This is the same parsed response that you would get passed to HTTPBuilder's response handler closure, but it is always buffered in-memory and the response stream is automatically closed. The `resp.data` offers the standard Java [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html) interface, i.e. `.keySet()` lists the top-level keys, and `get("keyname","alternate_value")` returns the value if defined or alternate if undef.
+The `resp` field in the above example is an instance of HttpResponseDecorator. Calling resp.getData() returns NULL, the data is available in the `map[reader]`. This is the same parsed response that you would get passed to HTTPBuilder's response handler closure, but it is always buffered in-memory and the response stream is automatically closed. The `data` offers the standard Java [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html) interface, i.e. `.keySet()` lists the top-level keys, and `get("keyname","alternate_value")` returns the value if defined or alternate if undef.
 
 ### POST a status update to Twitter!
 
