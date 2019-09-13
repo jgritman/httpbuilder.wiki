@@ -48,7 +48,7 @@ def data = resp['reader']
 assert resp.status == 200
 assert resp.contentType == JSON.toString()
 assert ( data instanceof List )
-assert data.status.size() > 0
+assert data.size() > 0
 ```
 
 All request parameters are defined here.
