@@ -67,9 +67,9 @@ def resp = twitter.post(
  
 assert resp.status == 200
 assert resp.headers.Status
-assert resp.data.text == msg
+assert resp['reader'].text == msg
  
-def postID = resp.data.id
+def postID = resp['reader'].id
 ```
 
 Note that the above example is posting the request data as application/x-www-form-urlencoded. (The twitter API doesn't support XML or JSON POST requests.) For this reason, a requestContentType parameter must be specified in order to identify how the request body should be serialized.
@@ -81,6 +81,6 @@ Since we never set a default content-type on the RESTClient instance or pass a c
 ```groovy
 resp = twitter.delete( path: "destroy/${postID}.json" )
 assert resp.status == 200
-assert resp.data.id == postID
-println "Test tweet ID ${resp.data.id} was deleted."
+assert resp['reader'].id == postID
+println "Test tweet ID ${resp['reader'].id} was deleted."
 ```
