@@ -1,4 +1,4 @@
-See also newer fork at https://github.com/http-builder-ng/http-builder-ng
+See also newer fork at https://github.com/NCAR/httpbuilder --and a refactor at https://github.com/http-builder-ng/http-builder-ng
 
 HTTPBuilder is optimized for three tasks:
 
